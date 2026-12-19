@@ -1,6 +1,6 @@
 # Presentación en Gamma
 
-- **Enlace público de Gamma:**
+- **Enlace público de Gamma:**[[LINK_GAMA](https://gamma.app/docs/Riesgos-y-prevencion-en-Ecolodge-Arroyo-Verde-91pnbus7y46nsgt)]
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (módulo, nombre, tecnicatura)
